@@ -11,7 +11,7 @@
 
 ## VIDEO MUESTRA DEL PROYECTO
 
-"""""
+(https://drive.google.com/drive/folders/1j7ww4tHElOnskWTG4ZPmuoQPDFBiaVDL?usp=sharing)
 
 API REST construida con FastAPI + SQLModel + PostgreSQL.
 
